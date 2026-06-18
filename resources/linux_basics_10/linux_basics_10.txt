@@ -1,0 +1,55 @@
+apt install htop
+htrop
+htop
+screen -ls
+exit
+cat live/screen.txt 
+nano live/screen.txt 
+ls
+mkdir files
+cd files
+for i in {1..10}; do echo "$i. text file." > file_$i.txt; done
+ls
+cat file_3.txt 
+cd ..
+scp files/ root@159.89.22.68:/root/
+scp -r files/ root@159.89.22.68:/root/
+git
+git clone https://github.com/yhilpisch/dx
+ls
+tree dx
+tree dx | less
+scp -r dx/ root@159.89.22.68:/root/
+ls
+rsync -av root@159.89.22.68:/root/files/ /root/from_remote/
+apt install rsync
+rsync -av root@159.89.22.68:/root/files/ /root/from_remote/
+ls
+ls from_remote/
+ls -an
+ls -an files
+rsync -av root@159.89.22.68:/root/files/ /root/from_remote/
+rm files/file_1.txt 
+ls files
+rsync -av root@159.89.22.68:/root/files/ /root/from_remote/
+rm from_remote/file_1.txt 
+rsync -av root@159.89.22.68:/root/files/ /root/from_remote/
+ls from_remote/
+ls -an from_remote/
+rsync -av root@159.89.22.68:/root/files/ /root/from_remote/
+ls -an from_remote/
+screen -ls
+exit
+ssh root@159.89.22.68
+exit
+bash live/logger.sh &
+pkill -f 'bash live/logger.sh'
+bash live/logger.sh &
+pkill -f 'bash live/lo'
+bash live/logger.sh &
+kill 4033
+bash live/logger.sh &
+pkill -f 'bash live/lo'
+history
+history -f live/linux_basics_10.txt
+history -w live/linux_basics_10.txt

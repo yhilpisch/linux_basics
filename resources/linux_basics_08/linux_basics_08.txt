@@ -1,0 +1,100 @@
+cd root
+ls
+cd live/
+ls ins*
+cat install.sh 
+bash install.sh 
+ls *.sh
+cat control.sh 
+nano delete.sh
+bash delete.sh filename
+cat delete.sh 
+nano delete.sh
+bash delete.sh filename
+ls
+mv delete.sh ..
+cd ..
+ls
+touch file.txt
+ls
+ls -an
+bash delete.sh file.txt 
+cat delete.sh 
+pwd
+$(pwd)
+echo $(pwd)
+ls
+nano create_files.sh
+bash create_files.sh 
+ls
+cat file_6.txt
+ls *.txt
+echo $(ls *.txt)
+cat $(ls *.txt)
+rm $(ls *.txt)
+ls
+date
+echo $(date)
+nano function_1.sh
+bash function_1.sh 
+cat function_1.sh 
+nano function_1.sh
+cp function_1.sh function_2.sh 
+ls
+nano function_2.sh 
+bash function_2.sh
+cp function_2.sh function_3.sh
+nano function_3.sh 
+bash function_3.sh 
+cat function_3.sh 
+cp function_3.sh function_4.sh
+nano function_4.sh
+bash function_4.sh 
+bash function_4.sh 15
+cat function_4.sh 
+ls /
+ls / | grep bin
+ls / | grep bin > bd
+ls
+cat bd
+arr=(10 20 30)
+arr
+$arr
+echo ${arr[1]}
+echo ${arr[0]}
+echo ${arr[2]}
+echo ${arr[-1]}
+echo ${arr[-2]}
+echo ${arr[-3]}
+echo ${arr[-4]}
+echo ${arr[@]}
+echo $(arr)
+echo $((arr))
+echo $((arr[2]))
+echo $(($arr[2]))
+echo $((arr[2]))
+nano array_1.sh
+bash array_1.sh 
+cp array_1.sh array_2.sh 
+nano array_2.sh 
+bash array_2.sh 
+nano array_2.sh 
+bash array_2.sh 
+nano array_2.sh 
+bash array_2.sh 
+nano array_2.sh 
+bash array_2.sh 
+cp array_2.sh array_3.sh
+nano array_3.sh 
+bash array_3.sh 
+nano array_3.sh 
+bash array_3.sh 
+nano array_3.sh 
+bash array_3.sh 
+nano array_3.sh 
+bash array_3.sh 
+ls
+cp *.sh live/
+ls
+cd live
+history -w linux_basics_08.txt

@@ -1,0 +1,102 @@
+cd root
+apt update
+apt upgrade -y
+apt install wget
+wget https://hilpisch.com/walden.txt
+ls
+wget http://classics.mit.edu/Tzu/artwar.1b.txt -O artofwar.txt
+ls
+head -n 25 artofwar.txt 
+tail -n 15 artofwar.txt 
+tail -n 25 artofwar.txt 
+grep state artofwar.txt 
+grep -n state artofwar.txt 
+grep -n power artofwar.txt 
+grep -n power *.txt 
+cp walden.txt walden_artofwar.txt
+cat artofwar.txt >> walden_artofwar.txt 
+ls
+grep -n power *.txt 
+head -25 walden
+head -25 walden.txt 
+head -25 artofwar.txt 
+head -n 7 artofwar.txt 
+cat -n artofwar.txt | less
+apt install less
+cat -n artofwar.txt | less
+tail -n 8 artofwar.txt 
+tail -n +8 artofwar.txt 
+tail -n +8 artofwar.txt | less
+tail -n +9 artofwar.txt | less
+cat -n artofwar.txt | less
+head -n -5 artofwar.txt 
+head -n -11 artofwar.txt 
+tail -n +9 artofwar.txt | head -n -11 | less 
+tail -n +9 artofwar.txt | head -n -11 > artofwar_cut.txt
+grep -n power *.txt 
+time
+time grep -n power *.txt 
+{1..4}
+echo {1..4}
+echo {2..12}
+echo {0..9}
+{1..10..2}
+echo {1..10..2}
+echo {5..0}
+echo {a..m}
+echo {A..L}
+echo {1..3}{a..c}
+seq 5
+seq 0 5
+seq 6 -1 2
+ls
+ls; echo "Another command."; ls -an
+ls && echo "Another command."
+ls || echo "Another command."
+1 || echo "Another command."
+cat walden.txt | less
+less walden.txt 
+less < walden.txt 
+i = 4
+i=4
+i
+$i
+echo $i
+echo {1..5}
+for i in {1..5}; do echo $i; done
+for i in {1..5}; do echo i; done
+for i in {1..5}; do echo This is text.; done
+echo *.txt
+for fn in *.txt; do echo $fn; done
+for i in {1..10}; do echo "$i. line of the file." > file.txt; done
+cat file.txt 
+for i in {1..10}; do echo "$i. line of the file." >> file.txt; done
+cat file.txt 
+rm file.txt 
+for i in {1..10}; do echo "$i. line of the file." >> file.txt; done
+cat file.txt 
+for i in {1..5}; do cp file.txt file_$i.txt; done
+ls
+mkdir folder
+mkdir -p folder/subfolder/subsub
+ls
+move file_2.txt folder
+mv file_2.txt folder
+mv file_3.txt folder
+mv file_4.txt folder/subfolder/
+mv file_5.txt folder/subfolder/subsub/
+cat file
+cat file.txt 
+grep "7. line" file.txt 
+grep -n "7. line" file.txt 
+grep -n "7. line" *.txt 
+grep -rn "7. line" *.txt 
+grep --help | less
+cd folder/
+grep -rn "7. line" *.txt 
+grep -rn "7. line" --include="*.txt" 
+cd ..
+grep -rn "7. line" --include="*.txt" 
+grep -rn "7. line" --include="*.txt" | sort
+cd live/
+history -w linux_basics_04.txt

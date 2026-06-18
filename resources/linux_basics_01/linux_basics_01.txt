@@ -1,0 +1,94 @@
+ls
+cd root
+apt update
+apt list --upgradable
+apt upgrade
+pwd
+ls
+ls -a
+ls
+ls -a
+ls -an
+ls -s
+ls -as
+pwd
+ls
+cd live
+ls
+cd ..
+ls
+cd ..
+ls
+cd tmp
+ls
+ls -an
+cd ~
+cd -
+cd ~
+cd /
+ls
+cd root
+cd /home
+cd ~
+echo
+echo "This is a string."
+touch fil1.txt
+ls
+cat fil1.txt 
+ls -an
+echo "This is a line of text."
+echo "This is a line of text." >> fil1.txt 
+ls -an
+cat fil1.txt 
+echo "This is another line of text." >> fil1.txt 
+ls -an
+cat fil1.txt 
+echo "This is a line of text." > fil1.txt 
+ls -an
+cat fil1.txt 
+echo "This is another line of text." >> fil1.txt 
+cat fil1.txt 
+ls
+mkdir folder
+ls
+mv fil1.txt folder
+ls
+ls folder/
+cd folder/
+ls
+ls -an
+mv fil1.txt file_1.txt
+ls
+cp file_1.txt ../
+ls
+cd ..
+ls
+ls folder/
+cp file_1.txt file_2.txt
+ls
+ls -an
+echo "This is another line of text." >> file_2.txt 
+ls -an
+cp -i *.txt folder/
+ls folder/
+ls
+ls folder/
+rm file_2.txt
+ls
+ls folder/
+rm folder
+rmdir folder/
+rm -r folder/
+ls
+mkdir folder
+mkdir folder/test/target
+mkdir -p folder/test/target
+ls folder/
+ls folder/test/
+cp file_1.txt folder/test/target/
+ls folder/test/target/
+cp file_1.txt folder/test/file_3.txt
+ls folder/test
+rm folder/
+rm -ri folder
+history -w live/linux_basics_01.txt

@@ -1,0 +1,66 @@
+cd root
+apt update
+apt upgrade -y
+ls
+cd live/
+echo "This is some text."
+echo "This is some text." > file.txt
+ls
+ls -an
+cat file.txt 
+echo "This is some text." >> file.txt
+cat file.txt 
+ls -an
+cat --help
+cat -n file.txt 
+cat --number file.txt 
+man cat
+unminimize
+cat --help
+more
+more --help
+more file.txt 
+less
+apt install less
+less
+less --help
+less file.txt 
+curl https://hilpisch.com/walden.txt
+wget https://hilpisch.com/walden.txt
+apt install curl wget
+curl https://hilpisch.com/walden.txt
+wget https://hilpisch.com/walden.txt
+ls
+cat -n walden.txt 
+apt install manpages man-db
+man
+man cat
+more walden.txt 
+less walden.txt 
+curl https://hilpisch.com/walden.txt > walden_.txt
+ls
+ls -an
+head
+head --help
+man head
+head walden.txt 
+head -n 5 walden.txt 
+head -n 15 walden.txt 
+head -n 15 walden_.txt 
+tail
+tail --help
+tail -n 10 walden.txt 
+rm walden_.txt 
+less -n walden.txt 
+grep
+man grep
+cat file.txt 
+cat file.txt | grep some
+cat file.txt | grep text
+cat walden.txt | grep pond
+cat 
+cat walden.txt | grep -n pond | less 
+cat walden.txt | grep -n pond
+cat walden.txt | grep pond
+cat walden.txt | grep pond | sort
+history -w linux_basics_02.txt 

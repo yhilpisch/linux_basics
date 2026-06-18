@@ -1,0 +1,106 @@
+cd root
+ls
+cd live
+ls
+ls .an
+ls -an
+bash install.sh 
+wget
+git
+less walden.txt 
+nano
+apt install nano
+nano install.sh 
+wget http://classics.mit.edu/Tzu/artwar.1b.txt -O artofwar.txt
+ls
+cd ..
+mv live/artofwar.txt .
+ls
+zip artofwar.zip artofwar.txt 
+zcat artofwar.zip 
+zless artofwar.zip 
+zgrep fire artofwar.zip
+zgrep --color fire artofwar.zip
+zgrep -n --color fire artofwar.zip
+git --depth=1 https://github.com/yhilpisch/dx
+git clone --depth=1 https://github.com/yhilpisch/dx
+ls
+tree
+nano live/install.sh 
+tree dx
+apt install tree
+tree dx
+tree -d dx
+tree -f dx
+zip -r dx.zip dx
+ls
+rm -rf dx
+ls
+unzip dx.zip
+ls
+ls dx
+unzip -l artofwar.zip 
+ls -an artofwar.*
+unzip -l dx.zip 
+unzip -v artofwar.zip 
+unzip -v dx.zip 
+ls dx
+ls
+pwd
+ls /root/dx
+zip dx_nonbs.zip dx -x \*.ipynb
+zip -r dx_nonbs.zip dx -x \*.ipynb
+unzip -l dx_nonbs.zip 
+ls
+zip -m aow.zip artofwar.txt 
+ls
+find . dx.zip
+find . *.zip
+find . *.txt
+find . -name "*.txt"
+find . -name "LICENSE.txt"
+find . -name LICENSE.txt
+find . LICENSE.txt
+find . "LICENSE.txt"
+find . -name "LICENSE.txt"
+ls
+unzip aow.zip 
+nano artofwar.txt 
+cat artofwar.txt 
+less artofwar.txt 
+find . artofwar.txt 
+find . LICENSE.txt
+find . -name "LICENSE.txt"
+find . -name "*.txt"
+find . -name "*.py"
+find . -name "*.ipynb"
+find . -type d -name "analytical"
+find . -type f -name "analytical"
+find . -type f -name "vola"
+find . -type f -name "vola*"
+find . -type f -name "*vola*"
+find . -type f -name "stochast*"
+find . -type f -name "*stochast*"
+find . -type f -size +1M
+find . -type f -size +1k -size -10k
+find . -type f -size +2k -size -10k
+find . -type f -size +2k -size -10k -name "*.py"
+find . -type f -size +2k -size -10k -name "*.ipynb"
+find . -name "*.md" -exec cat {} \;
+find . -name "*.md" -exec less {} \;
+find . -name "*.txt" -exec cat {} >> text_collection.txt \;
+ls
+less text_collection.txt 
+find . -name "*.py" -exec cat {} >> python_scripts.txt \;
+less python_scripts.txt 
+nano python_scripts.txt 
+ls
+rm *.txt
+ls
+grep -r --include="*.py" "import numpy as np"
+grep -rn --include="*.py" "import numpy as np"
+nano dx/dx/analytical/stoch_vol_jump_diffusion.py
+nano dx/dx/analytical/jump_diffusion.py:26
+ls
+cd live/
+history -w linux_basics_06.txt

@@ -1,0 +1,89 @@
+ls
+cd root
+ls live/
+bash live/install.sh 
+cat live/install.sh 
+nano live/install.sh 
+ls
+cd live/
+nano
+nano argparse.sh
+ls
+bash argparse.sh 
+cat argparse.sh 
+bash argparse.sh ARGUMENT
+n=100
+n
+$n
+echo $n
+cat argparse.sh 
+bash argparse.sh 102
+bash argparse.sh file.txt
+nano argparse.sh 
+bash argparse.sh 1st_arg 2nd_arg
+nano argparse.sh 
+bash argparse.sh 1st_arg 2nd_arg
+ls -n
+./argparse.sh 
+argparse.sh
+chmod u+x argparse.sh 
+ls
+./argparse.sh 
+./argparse.sh 1st 102
+cat argparse.sh 
+#!/bin/bash
+ls -n
+nano variables.sh
+bash variables.sh 
+cat variables.sh 
+nano variables.sh 
+bash variables.sh 
+nano variables.sh 
+bash variables.sh 
+for i in {1..7}; do echo $i; done
+10 - 5
+(10 - 5)
+$(10 - 5)
+echo $n
+a=10-5
+a
+$a
+a="10-5"
+$a
+10 > 5
+ls
+cat 5
+echo 10 > 5
+cat 5
+rm 5
+((10 - 5))
+echo ((10 - 5))
+echo $((10 - 5))
+((10 > 5))
+ls
+((10 > 5))
+$((10 > 5))
+echo $((10 > 5))
+echo $((10 < 5))
+echo n$
+echo $n
+echo $(($n < 5))
+echo $((n < 5))
+echo $n
+if ((n > 50)); then echo "True"; else echo "False"; fi
+if ((n < 50)); then echo "True"; else echo "False"; fi
+if ((n < 50)); then echo "True"; else echo "False"; ; fi
+nano control.sh
+bash control.sh 
+bash control.sh ARG_1
+nano control.sh 
+bash control.sh ARG_1 15
+bash control.sh ARG_1 5
+nano control.sh 
+nano control.sh 10 20
+bash control.sh 10 20
+nano control.sh 
+bash control.sh 10 20
+bash control.sh 10 2
+ls
+history -w linux_basics_07.txt

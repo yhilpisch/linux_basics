@@ -1,0 +1,45 @@
+cd root/
+ls
+cd live/
+ls
+bash install.sh 
+apt install openssh-client
+ssh-keygen
+cd ..
+ls -an
+ls .ssh/
+ls -an .ssh/
+cat .ssh/id_rsa
+cat .ssh/id_rsa.pub 
+ssh root@165.232.122.1
+ssh root@165.232.122.1 "ls -an"
+IP=165.232.122.1
+echo $IP
+ssh root@$IP "ls -an"
+ls
+scp
+scp live/install.sh root@$IP:/root/
+ssh root@$IP "ls"
+ssh root@$IP "bash install.sh"
+mkdir files
+ls
+for i in {1..10}; do echo "This is file no.$i." > file_$i.txt; done
+ls files
+ls
+mv *.txt files
+ls files
+cat $(ls files)
+cat files/$(ls files)
+cd files
+cat $(ls files)
+cat $(ls *.txt)
+cd ..
+scp -r /root/files/ root@$IP:/root
+ssh root@$IP ls
+ssh root@$IP "ls files"
+scp -r /root/files/ root@$IP:/root
+ssh root@$IP
+cd root
+ls
+cd live
+history -w linux_basics_09.txt

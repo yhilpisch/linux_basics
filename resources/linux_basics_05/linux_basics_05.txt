@@ -1,0 +1,121 @@
+ls
+cd root; apt update && apt upgrade -y
+ls
+ls live
+wget
+apt install wget
+ls
+wget https://hilpisch.com/walden.txt
+ls
+cat walden.txt 
+less walden.txt 
+apt install less
+less walden.txt 
+head walden.txt 
+tail walden.txt 
+grep pond walden.txt 
+grep -n pond walden.txt 
+wc
+grep -n pond walden.txt | wc
+grep -n pond walden.txt | wc -l
+for i in {1..10}; do echo "$i. line in this text file." >> file.txt; done
+cat file.txt 
+grep "text file" file.txt 
+grep -n "text file" file.txt 
+git
+apt install git
+git
+ls
+git clone https://github.com/yhilpisch/dx
+pwd
+ls
+ls -an
+cd dx
+ls
+ls data
+ls dx
+ls
+cd dx
+ls
+ls analytical/
+ls
+cat frame.py 
+ls
+ls models/
+pwd
+ls valuation/
+cd ..
+ls
+tree
+apt install tree
+tree dx
+tree -a dx
+cat ls
+cd dx
+ls
+ls -an
+cat .gitignore
+ls -an .giti*
+ls -an .git*
+cd ~
+ls -an
+tree -d dx
+tree -f dx
+cat dx/dx/models/geometric_brownian_motion.py
+tree -f dx
+less dx/dx/valuation/derivatives_portfolio.py
+tree -L 2 dx
+tree -L 3 dx
+tree -L 1 dx
+ls
+cat file.txt 
+grep text *.txt
+grep -r numpy *.py
+grep -r numpy --include="*.py"
+grep -r pandas --include="*.py"
+grep -rn numpy --include="*.py"
+grep -rn volatility --include="*.py"
+grep -rn volatility --include="*.py" | wc -l
+grep -rn volatility --include="*.ipynb"
+grep -rn volatility --include="*.md"
+zip
+apt install zip
+zip
+ls
+zip file.zip file.txt 
+ls
+ls -an
+zcat file.zip
+cat file.zip
+zless file.zip 
+less file.zip
+zgrep text file.zip
+zgrep 9 file.zip
+unzip file.zip 
+ls
+ls -an
+for i in {1..100}; do cat walden.txt >> large_walden.txt; done
+ls -an
+zip large.zip large_walden.txt 
+ls -an larg*
+grep thundering walden.txt 
+zgrep "thundering of the pond" large.zip
+zgrep -n "thundering of the pond" large.zip
+zgrep -nc "thundering of the pond" large.zip
+zgrep -c "thundering of the pond" large.zip
+zgrep --help
+grep --help | less
+zgrep --color "thundering of the pond" large.zip
+zgrep -n --color "thundering of the pond" large.zip
+grep -c pond walden.txt 
+zgrep -c pond large.zip 
+time zgrep -c pond large.zip 
+for i in {1..100}; do cat walden.txt >> large_walden.txt; done
+ls -an
+rm large.zip
+time zip large.zip large_walden.txt 
+ls -an larg*
+ls -anh larg*
+time zgrep -c pond large.zip 
+cd live
+history -w linux_basics_05.txt

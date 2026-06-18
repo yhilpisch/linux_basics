@@ -1,0 +1,87 @@
+ls
+cd root
+apt update
+apt upgrade -y
+unminimize
+apt install manpages man-db
+man cat
+wget
+cat
+apt install wget
+wget
+wget https://hilpisch.com/walden.txt
+ls
+ls -an
+head walden.txt 
+head -n 10 walden.txt 
+head -n 20 walden.txt 
+head -20 walden.txt 
+tail walden.txt 
+tail -n 20 walden.txt 
+cat walden.txt | grep pond
+cat walden.txt | grep -n pond
+cat walden.txt | grep -n the
+cat walden.txt | grep -n pond
+grep -n pond walden.txt 
+grep -n pond walden.txt | wc
+grep -n pond walden.txt | wc -l
+cat walden.txt 
+cat walden.txt | grep -oE '\w+'
+cat walden.txt | grep -oE '\w+' | uniq
+cat walden.txt | grep -oE '\w+'
+cat walden.txt | grep -oE '\w+' > result.txt
+less result.txt 
+apt install less
+less result.txt 
+cat walden.txt | grep -oE '\w+'| uniq > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+'| sort > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+'| sort | uniq > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+{5, 12}'| sort | uniq > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+{5..12}'| sort | uniq > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+'| sort | uniq > result.txt
+less result.txt 
+cat walden.txt | grep -E '[0-9]+' | sort | uniq > result.txt
+less result.txt 
+cat walden.txt | grep -E '[0-9]+' > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+'| sort | uniq > result.txt
+less result.txt 
+cat walden.txt | grep -oE '\w+'| sort | uniq | grep -v '^[0-9]' > result.txt
+less result.txt 
+echo "This is A SPECIAL, LITTLE text." > file.txt
+cat file.txt 
+cat file.txt | tr [:upper:] [:lower:]
+head -n 20 walden.txt | tr [:upper:] [:lower:]
+cat walden.txt | grep -oE '\w+'| tr [:upper:] [:lower:] | sort | uniq | grep -v '^[0-9]' > result.txt
+less result.txt 
+cat result.txt | wc -l
+cat walden.txt | grep -oE '\w{6}'
+cat walden.txt | grep -oE '\w+{6}'
+cat walden.txt | grep -oE '\w+{6,12}'
+cat walden.txt | grep -oE '\w+{6, 12}'
+cat walden.txt | grep -oE '\w+{6,12}'
+cat walden.txt | grep -oE '\w+{5,12}'
+cat walden.txt | grep -oE '\w+{5,12}' | tr [:upper:] [:lower]
+cat walden.txt | grep -oE '\w+{5,12}' | tr [:upper:] [:lower] | sort
+cat walden.txt | grep -oE '\w+{5,12}' | tr [:upper:] [:lower] | sort | uniq -c
+cat walden.txt | grep -oE '\w+{5,12}' | tr [:upper:] [:lower] | sort | uniq
+cat walden.txt | grep -oE '\w+{5,12}' | tr [:upper:] [:lower] | sort | uniq > result.txt
+less result.txt 
+cat result.txt 
+more result.txt 
+cat walden.txt | grep -oE '\w+{5,12}' | tr [:upper:] [:lower:] | sort | uniq > result.txt
+less result.txt 
+cat result.txt | wc -l
+cat walden.txt | grep -oE '\w+{5}' | tr [:upper:] [:lower:] | sort | uniq > result.txt
+cat result.txt | wc -l
+less result.txt 
+wget http://classics.mit.edu/Tzu/artwar.1b.txt
+head -n 20 artwar.1b.txt 
+ls
+cd live/
+history -w linux_basics_03.txt
